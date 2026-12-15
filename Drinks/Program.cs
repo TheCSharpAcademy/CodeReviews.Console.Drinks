@@ -12,7 +12,7 @@ builder.Logging.AddFilter("System.Net.Http.HttpClient", LogLevel.Warning);
 builder.Services.AddCustomServices();
 builder.Services.AddHttpClient<ImageService>();
 
-EnsureMinimumSize.EnsureMinSize(150, 50);
+//EnsureMinimumSize.EnsureMinSize(150, 50);
 
 
 using var host = builder.Build();
